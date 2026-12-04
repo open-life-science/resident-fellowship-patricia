@@ -40,6 +40,7 @@
 * [09-11-2026](#week-9-november-2026)
 * [16-11-2026](#week-16-november-2026)
 * [23-11-2026](#week-23-november-2026)
+* [30-11-2026](#week-30-november-2026)
   
 ## 2025
 * [01-09-2025](#week-1-september-2025)
@@ -79,6 +80,42 @@
 ### Any other topics
 
 This space is yours to add to as needed.
+
+## Week: 30 November 2026
+### What brought you joy this week?
+
+* Retro with Gracielle and seeing the end of year blog post come together.
+* Some of the small group and side discussions at the OSC meeting.
+ 
+### What did you achieve?
+* I finally scheduled one of the fireside chats!
+* Team meeting
+* A lot of OSC meeting time
+* 1-1 with Bethan
+* Monthly/Quarterly PEM tasks
+* Contract amendments for next year
+* Check-in with Arielle to scope work for next year
+* Closing out grants
+* FSC/Finance link-ups
+* Write my blog bits
+* Host co-working
+* Wrangle some last minute DisCouRSE submission bits
+
+### What did you struggle with?
+
+* Energy towards the end of a long meeting day.
+* Also, did extra hours and not a fan of the repeated realization that some of the fun tasks that take a bit longer only happen when extraordinary circumstances allow me focus time and I work more than I should that week. 😭
+* Had to switch phone and setting up work slack again did not go smoothly. Need to make sure I have all my authenticators sorted, too.
+
+#### Which coaching insights have you drawn on to help?
+Score tracking
+
+#### What would future P say about this week? Any areas where she would have behaved differently?
+Could have done better with slack pings - they were not always worded the best and aimed at people with limited capacity and probably caused more stress and frustration than I intended. Didn't consider the difference between pings in regular periods when there's a timely sync check-in following and keeping things going when there's a long period between face to face time and quick pings not being as helpful as they initially seem.
+
+### Any other topics
+
+* Signed up for more volunteer work over Christmas - why do I do this?
 
 ## Week: 23 November 2026
 
