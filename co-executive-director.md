@@ -41,6 +41,7 @@
 * [16-11-2026](#week-16-november-2026)
 * [23-11-2026](#week-23-november-2026)
 * [30-11-2026](#week-30-november-2026)
+* [07-12-2026](#week-7-december-2026)
   
 ## 2025
 * [01-09-2025](#week-1-september-2025)
@@ -81,6 +82,41 @@
 
 This space is yours to add to as needed.
 
+## Week: 7 December 2026
+
+### What brought you joy this week?
+
+* Checking in with Sara
+* Difficult but helpful conversation with Yo
+ 
+### What did you achieve?
+* Coaching session
+* Team meeting
+* OSC weekly meeting
+* OLS governance committee
+* RCMCoop budget review
+* IFRS mentor matching meeting
+* Nebula report review
+* Fireside chat follow ups
+* 1-1 with Bethan
+* Some payroll admin and shuffling of calendars
+  
+### What did you struggle with?
+
+* Keeping my score tracking going
+* Health issues flaring up - some low energy days and day off needed to be recovery time.
+
+#### Which coaching insights have you drawn on to help?
+* That I might be able to pick people up on their offers of help.
+
+#### What would future P say about this week? Any areas where she would have behaved differently?
+She was okay with it for most of it. Maybe would have called it sick for some parts instead of making it work with all the drugs.
+
+### Any other topics
+
+* Started yet more volunteer work and unsurprisingly has CoIs.
+* Mentee check-in after ages was good.
+ 
 ## Week: 30 November 2026
 ### What brought you joy this week?
 
