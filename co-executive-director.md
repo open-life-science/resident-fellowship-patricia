@@ -42,6 +42,7 @@
 * [23-11-2026](#week-23-november-2026)
 * [30-11-2026](#week-30-november-2026)
 * [07-12-2026](#week-7-december-2026)
+* [14-12-2026](#week-14-december-2026)
   
 ## 2025
 * [01-09-2025](#week-1-september-2025)
@@ -81,6 +82,37 @@
 ### Any other topics
 
 This space is yours to add to as needed.
+
+## Week: 14 December 2026
+### What brought you joy this week?
+
+* Helpful co-workings
+ 
+### What did you achieve?
+* Prep and run team meeting social
+* Schedule meetings for January
+* LoS for a project
+* Book trip to London in January
+* Reconciliation
+* Meeting with sloan
+* OSC regular meeting
+* 1-1 with Gracielle
+* Co-Exec catch-up
+* Last rounds of payroll bits
+* Annual finance wrap up management queries part 1
+
+### What did you struggle with?
+
+* Energy levels. Badly. 
+
+#### Which coaching insights have you drawn on to help?
+
+#### What would future P say about this week? Any areas where she would have behaved differently?
+Not sure right now.
+
+### Any other topics
+
+No, I'm just done.
 
 ## Week: 7 December 2026
 
